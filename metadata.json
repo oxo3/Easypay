@@ -1,0 +1,6 @@
+{
+  "name": "easypay",
+  "description": "সহজ পে ইউপিআই - A premium, secure payments applet featuring multi-layered encryption simulations, device security shield monitoring, custom secure PIN entry, biometric guards, screen recording blockers, and Room persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

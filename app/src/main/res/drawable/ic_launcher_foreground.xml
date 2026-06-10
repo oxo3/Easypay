@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glossy, Wet-textured Liquid Symbiote Mask Structure -->
+    <path
+        android:pathData="M54,16 C76,16 90,32 90,54 C90,74 76,92 54,92 C32,92 18,74 18,54 C18,32 32,16 54,16 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="16"
+                android:endX="54"
+                android:endY="92">
+                <item android:offset="0.0" android:color="#1A2235" />
+                <item android:offset="0.5" android:color="#0F1420" />
+                <item android:offset="1.0" android:color="#010204" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Venom Left Eye (Flame-shaped, menacing white blade) -->
+    <path
+        android:pathData="M 48,58 C 45,46 36,36 24,36 C 26,48 32,58 40,64 C 44,66 48,63 48,58 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Venom Right Eye (Flame-shaped, menacing white blade - Mirrored) -->
+    <path
+        android:pathData="M 60,58 C 63,46 72,36 84,36 C 82,48 76,58 68,64 C 64,66 60,63 60,58 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Menacing razor sharp symbiote grin -->
+    <path
+        android:pathData="M34,73 C42,80 66,80 74,73 C66,76 42,76 34,73 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Dynamic organic symbiote splash details around the head contour -->
+    <path
+        android:pathData="M 22,25 Q 16,34 21,40 Q 23,32 22,25 Z"
+        android:fillColor="#010204" />
+    <path
+        android:pathData="M 86,25 Q 92,34 87,40 Q 85,32 86,25 Z"
+        android:fillColor="#010204" />
+    <path
+        android:pathData="M 54,13 Q 54,8 55,15 Z"
+        android:fillColor="#1A2235" />
+</vector>
